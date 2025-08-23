@@ -1,1 +1,56 @@
-/* You can add global styles to this file, and also import other style files */
+/* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background: #f4f7fa;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: #1976d2;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #0d47a1;
+}
+
+/* Navbar */
+nav {
+  background: #1976d2;
+  padding: 12px 20px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  font-weight: 500;
+  margin: 0 10px;
+}
+
+nav a.active {
+  border-bottom: 2px solid #fff;
+}
+
+/* Container utility */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Buttons (default) */
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+}

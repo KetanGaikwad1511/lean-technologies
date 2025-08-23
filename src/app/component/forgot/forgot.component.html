@@ -1,0 +1,11 @@
+<div class="container">
+  <h2>Forgot Password</h2>
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <label>Email</label>
+    <input type="email" formControlName="email" placeholder="Enter your email">
+    <button type="submit">Reset Password</button>
+
+    
+    <p *ngIf="msg" class="message">{{ msg }}</p>
+  </form>
+</div>
